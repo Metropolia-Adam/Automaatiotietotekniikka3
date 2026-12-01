@@ -1,6 +1,6 @@
 # Toimintasuunnitelma
 
-## Osallistujat ja kunkin osuus
+## Adam Hussain & Mark Tamm
 
 ## Palautteen analyysi ja kehityskohteiden tärkeysjärjestys
 
