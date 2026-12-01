@@ -59,4 +59,4 @@ Vastuu ja työmäärä:
 
 Onnistuminen:
 
-Kun sovellus on testattu toimivaksi. 
+Kun sovellus on testattu toimivaksi tai silleen niinku sitku ollaan varmoja et se on ok. Tietysti myös dokumentointi muutoksista yms.
